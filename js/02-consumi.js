@@ -7,8 +7,8 @@ const sogliaAllarme = 15;
 
 /*
   QUALE METODO? (una risposta per ogni domanda della traccia)
-  Voglio:
-  Metodo:
+  Voglio: Stampare in console i consumu con il numero del giorno. Inoltre se il consumo supera sogliaAllarme, stampo con console.warn
+  Metodo: forEach
   Restituisce:
 
   STEPS
@@ -19,6 +19,17 @@ const sogliaAllarme = 15;
 
 // # Il tuo codice
 
+consumiKwh.forEach((consumo, indice) => {
+  if (consumo > sogliaAllarme) {
+    console.warn(`Giorno ${indice + 1} : ${consumo}, Consumo alto!`)
+  }
+  else {
+    console.log(`Giorno ${indice + 1}: ${consumo} Kwh`)
+  }
+});
+
+/* con il foreach lavoro direttamente sulla costante che ho e all'interno della funzione
+metto tutti gli if del caso e poi stampo */
 
 // # Le prove: una riga di console.log per ogni caso di "Come verifichi"
 
