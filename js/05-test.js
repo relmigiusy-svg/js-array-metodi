@@ -7,7 +7,7 @@ const esitiTest = [true, true, false, true];
 /*
   QUALE METODO? (una risposta per ogni domanda della traccia)
   Voglio:
-  Metodo:
+  Metodo: some ed every
   Restituisce:
 
   STEPS
@@ -18,6 +18,13 @@ const esitiTest = [true, true, false, true];
 
 // # Il tuo codice
 
+// dato che devo usare some o every mi devo ricordare che some risponde alladomanda "almeno uno supera
+// la condizione?" mentre every "la superano tutti?"
+
+const tuttiSuperati = esitiTest.every((esito) => esito)
+const testFallito = esitiTest.some((esito) => esito === false);
 
 // # Le prove: una riga di console.log per ogni caso di "Come verifichi"
 
+console.log(tuttiSuperati);
+console.log(testFallito);

@@ -18,12 +18,12 @@ const stelleRecensioni = [5, 3, 4, 5, 2, 5, 1, 4];
 
 // # Il tuo codice
 const RecensioniAlmenoQuattro = stelleRecensioni.filter((recensione) => recensione >= 4);
-const RecensioniPiùQuattro = stelleRecensioni.filter((recensione) => recensione > 4);
-const RecensioniPiùCinque = stelleRecensioni.filter((recensione) => recensione > 5);
+const RecensioniPiuQuattro = stelleRecensioni.filter((recensione) => recensione > 4);
+const RecensioniPiuCinque = stelleRecensioni.filter((recensione) => recensione > 5);
 // # Le prove: una riga di console.log per ogni caso di "Come verifichi"
 
 console.log(RecensioniAlmenoQuattro);
 console.log(`Recensioni da 4 stelle in su: ${RecensioniAlmenoQuattro.length}`);
-console.log(RecensioniPiùQuattro)
-console.log(`Recensioni da 4 stelle in su: ${RecensioniPiùQuattro.length}`);
-console.log(RecensioniPiùCinque);
+console.log(RecensioniPiuQuattro)
+console.log(`Recensioni da 4 stelle in su: ${RecensioniPiuQuattro.length}`);
+console.log(RecensioniPiuCinque);
