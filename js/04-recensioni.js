@@ -6,9 +6,9 @@ const stelleRecensioni = [5, 3, 4, 5, 2, 5, 1, 4];
 
 /*
   QUALE METODO? (una risposta per ogni domanda della traccia)
-  Voglio:
-  Metodo:
-  Restituisce:
+  Voglio: un nuovo array RecensioniAlmenoQuattro e lo stampo
+  Metodo: utilizzo il filter
+  Restituisce: numero
 
   STEPS
   1 -
@@ -17,7 +17,13 @@ const stelleRecensioni = [5, 3, 4, 5, 2, 5, 1, 4];
 */
 
 // # Il tuo codice
-
-
+const RecensioniAlmenoQuattro = stelleRecensioni.filter((recensione) => recensione >= 4);
+const RecensioniPiùQuattro = stelleRecensioni.filter((recensione) => recensione > 4);
+const RecensioniPiùCinque = stelleRecensioni.filter((recensione) => recensione > 5);
 // # Le prove: una riga di console.log per ogni caso di "Come verifichi"
 
+console.log(RecensioniAlmenoQuattro);
+console.log(`Recensioni da 4 stelle in su: ${RecensioniAlmenoQuattro.length}`);
+console.log(RecensioniPiùQuattro)
+console.log(`Recensioni da 4 stelle in su: ${RecensioniPiùQuattro.length}`);
+console.log(RecensioniPiùCinque);
