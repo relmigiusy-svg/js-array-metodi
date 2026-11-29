@@ -6,9 +6,9 @@ const temperatureMedie = [3.5, 1.2, -0.8, 2.1, 4, -2.3, 0.5];
 
 /*
   QUALE METODO? (una risposta per ogni domanda della traccia)
-  Voglio:
-  Metodo:
-  Restituisce:
+  Voglio: devo scoprire se c'è almeno un giorno sotto zero e poi contare anche quanti sono
+  Metodo: some e filter
+  Restituisce: booleano e poi un numero
 
   STEPS
   1 -
@@ -17,7 +17,9 @@ const temperatureMedie = [3.5, 1.2, -0.8, 2.1, 4, -2.3, 0.5];
 */
 
 // # Il tuo codice
-
-
+const temperatureSottoZero = temperatureMedie.some((temperatura) => temperatura < 0);
+const giorniSottoZero = temperatureMedie.filter((temperatura) => temperatura < 0)
 // # Le prove: una riga di console.log per ogni caso di "Come verifichi"
 
+console.log(temperatureSottoZero);
+console.log(giorniSottoZero.length)

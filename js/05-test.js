@@ -28,3 +28,5 @@ const testFallito = esitiTest.some((esito) => esito === false);
 
 console.log(tuttiSuperati);
 console.log(testFallito);
+
+// si può stampare anche diretta<mente in console se non vogliamo la nuova costante
